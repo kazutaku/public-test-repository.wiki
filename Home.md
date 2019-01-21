@@ -1,1 +1,1 @@
-Welcome to the public-test-repository wiki!
+#### このリポジトリは公開のチェックとして作成した。
